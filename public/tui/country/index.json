@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T12:30:12.194Z",
+  "last_updated": "2026-12-28T14:21:40.718Z",
   "caps": {
     "Spanje": 600,
     "Griekenland": 650,
@@ -12,123 +12,141 @@
   "countries": {
     "Tsjechië": {
       "cap": 700,
-      "total": 55,
-      "under_cap": 55,
+      "total": 48,
+      "under_cap": 48,
       "file": "tui/country/tsjechi_under_700.json"
-    },
-    "Portugal": {
-      "cap": 650,
-      "total": 245,
-      "under_cap": 167,
-      "file": "tui/country/portugal_under_650.json"
     },
     "Spanje": {
       "cap": 600,
-      "total": 829,
-      "under_cap": 424,
+      "total": 747,
+      "under_cap": 382,
       "file": "tui/country/spanje_under_600.json"
+    },
+    "Portugal": {
+      "cap": 650,
+      "total": 206,
+      "under_cap": 137,
+      "file": "tui/country/portugal_under_650.json"
     },
     "Verenigd Koninkrijk": {
       "cap": 700,
-      "total": 98,
-      "under_cap": 89,
+      "total": 75,
+      "under_cap": 66,
       "file": "tui/country/verenigd_koninkrijk_under_700.json"
     },
     "Italië": {
       "cap": 650,
-      "total": 74,
-      "under_cap": 56,
+      "total": 185,
+      "under_cap": 123,
       "file": "tui/country/itali_under_650.json"
     },
     "Oostenrijk": {
       "cap": 700,
-      "total": 149,
-      "under_cap": 61,
+      "total": 134,
+      "under_cap": 56,
       "file": "tui/country/oostenrijk_under_700.json"
     },
     "Ierland": {
       "cap": 700,
-      "total": 6,
-      "under_cap": 6,
+      "total": 9,
+      "under_cap": 9,
       "file": "tui/country/ierland_under_700.json"
-    },
-    "Polen": {
-      "cap": 700,
-      "total": 27,
-      "under_cap": 27,
-      "file": "tui/country/polen_under_700.json"
     },
     "Hongarije": {
       "cap": 700,
-      "total": 6,
-      "under_cap": 6,
+      "total": 22,
+      "under_cap": 22,
       "file": "tui/country/hongarije_under_700.json"
-    },
-    "Turkije": {
-      "cap": 700,
-      "total": 234,
-      "under_cap": 55,
-      "file": "tui/country/turkije_under_700.json"
-    },
-    "Zweden": {
-      "cap": 700,
-      "total": 40,
-      "under_cap": 25,
-      "file": "tui/country/zweden_under_700.json"
     },
     "IJsland": {
       "cap": 700,
-      "total": 3,
-      "under_cap": 3,
+      "total": 12,
+      "under_cap": 12,
       "file": "tui/country/ijsland_under_700.json"
     },
-    "Tunesië": {
+    "Marokko": {
       "cap": 700,
-      "total": 41,
-      "under_cap": 29,
-      "file": "tui/country/tunesi_under_700.json"
+      "total": 6,
+      "under_cap": 4,
+      "file": "tui/country/marokko_under_700.json"
     },
     "Malta": {
       "cap": 700,
-      "total": 13,
-      "under_cap": 8,
+      "total": 29,
+      "under_cap": 22,
       "file": "tui/country/malta_under_700.json"
     },
-    "Noord Macedonië": {
+    "Polen": {
       "cap": 700,
-      "total": 5,
-      "under_cap": 5,
-      "file": "tui/country/noord_macedoni_under_700.json"
+      "total": 21,
+      "under_cap": 20,
+      "file": "tui/country/polen_under_700.json"
     },
-    "Noorwegen": {
+    "Turkije": {
       "cap": 700,
-      "total": 10,
-      "under_cap": 4,
-      "file": "tui/country/noorwegen_under_700.json"
+      "total": 196,
+      "under_cap": 46,
+      "file": "tui/country/turkije_under_700.json"
+    },
+    "Tunesië": {
+      "cap": 700,
+      "total": 16,
+      "under_cap": 13,
+      "file": "tui/country/tunesi_under_700.json"
+    },
+    "Zweden": {
+      "cap": 700,
+      "total": 34,
+      "under_cap": 16,
+      "file": "tui/country/zweden_under_700.json"
     },
     "Kroatië": {
       "cap": 700,
-      "total": 1,
-      "under_cap": 1,
+      "total": 4,
+      "under_cap": 3,
       "file": "tui/country/kroati_under_700.json"
+    },
+    "Noorwegen": {
+      "cap": 700,
+      "total": 13,
+      "under_cap": 4,
+      "file": "tui/country/noorwegen_under_700.json"
+    },
+    "Noord Macedonië": {
+      "cap": 700,
+      "total": 8,
+      "under_cap": 5,
+      "file": "tui/country/noord_macedoni_under_700.json"
     },
     "Verenigde Staten": {
       "cap": 700,
-      "total": 116,
+      "total": 90,
       "under_cap": 0,
       "file": "tui/country/verenigde_staten_under_700.json"
     },
-    "Tanzania": {
+    "Kaapverdië": {
       "cap": 700,
-      "total": 38,
+      "total": 2,
       "under_cap": 0,
-      "file": "tui/country/tanzania_under_700.json"
+      "file": "tui/country/kaapverdi_under_700.json"
+    },
+    "Montenegro": {
+      "cap": 700,
+      "total": 1,
+      "under_cap": 0,
+      "file": "tui/country/montenegro_under_700.json"
     },
     "Senegal": {
       "cap": 700,
-      "total": 6,
+      "total": 3,
       "under_cap": 0,
       "file": "tui/country/senegal_under_700.json"
+    },
+    "Thailand": {
+      "cap": 700,
+      "total": 34,
+      "under_cap": 0,
+      "file": "tui/country/thailand_under_700.json"
     },
     "Sri Lanka": {
       "cap": 700,
@@ -136,23 +154,29 @@
       "under_cap": 0,
       "file": "tui/country/sri_lanka_under_700.json"
     },
-    "Thailand": {
+    "Jamaica": {
       "cap": 700,
-      "total": 39,
+      "total": 6,
       "under_cap": 0,
-      "file": "tui/country/thailand_under_700.json"
+      "file": "tui/country/jamaica_under_700.json"
     },
     "Indonesië": {
       "cap": 700,
-      "total": 4,
+      "total": 8,
       "under_cap": 0,
       "file": "tui/country/indonesi_under_700.json"
     },
     "Mauritius": {
       "cap": 700,
-      "total": 8,
+      "total": 14,
       "under_cap": 0,
       "file": "tui/country/mauritius_under_700.json"
+    },
+    "Mexico": {
+      "cap": 700,
+      "total": 9,
+      "under_cap": 0,
+      "file": "tui/country/mexico_under_700.json"
     },
     "Roemenië": {
       "cap": 700,
@@ -160,29 +184,29 @@
       "under_cap": 0,
       "file": "tui/country/roemeni_under_700.json"
     },
-    "Mexico": {
+    "Malediven": {
       "cap": 700,
-      "total": 5,
+      "total": 7,
       "under_cap": 0,
-      "file": "tui/country/mexico_under_700.json"
+      "file": "tui/country/malediven_under_700.json"
+    },
+    "Tanzania": {
+      "cap": 700,
+      "total": 21,
+      "under_cap": 0,
+      "file": "tui/country/tanzania_under_700.json"
     },
     "Zuid Afrika": {
       "cap": 700,
-      "total": 15,
+      "total": 6,
       "under_cap": 0,
       "file": "tui/country/zuid_afrika_under_700.json"
     },
     "Suriname": {
       "cap": 700,
-      "total": 8,
+      "total": 7,
       "under_cap": 0,
       "file": "tui/country/suriname_under_700.json"
-    },
-    "Jamaica": {
-      "cap": 700,
-      "total": 3,
-      "under_cap": 0,
-      "file": "tui/country/jamaica_under_700.json"
     },
     "Vietnam": {
       "cap": 700,
@@ -192,7 +216,7 @@
     },
     "Swaziland": {
       "cap": 700,
-      "total": 3,
+      "total": 4,
       "under_cap": 0,
       "file": "tui/country/swaziland_under_700.json"
     },
@@ -201,12 +225,6 @@
       "total": 1,
       "under_cap": 0,
       "file": "tui/country/panama_under_700.json"
-    },
-    "Malediven": {
-      "cap": 700,
-      "total": 2,
-      "under_cap": 0,
-      "file": "tui/country/malediven_under_700.json"
     },
     "Peru": {
       "cap": 700,
